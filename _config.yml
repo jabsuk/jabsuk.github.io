@@ -34,7 +34,8 @@ content:
         caption: 2024 - Present
         sub_title: Software Developer
         description: |
-          * **Software Engineering:** Design and development of microservices using Java (Spring Boot) and Angular.
+          * **Software Engineering:** Design and development of microservices and REST APIs using Java (Spring Boot) and Angular.
+          * **Production Support:** Investigation of production incidents (Kibana, Dynatrace, OpenShift), merge request reviews, task estimation and direct work with the client.
           * **Productivity Optimization:** Developed custom CLI tools for parallel microservice orchestration and Git workflow standardization.
           * **Data Processing:** Implementation of batch processes for mass data loading using Spring Batch and JPA.
           * **Infrastructure & DevOps:** Managed deployments with Docker/Jenkins and handled asynchronous communication with RabbitMQ.
@@ -44,9 +45,9 @@ content:
     layout: list
     content:
       - layout: top-middle
-        title: AI Automation & Agents
+        title: AI Orchestration Tool
         description: |
-          Development of personal AI agents and Python tools to automate manual workflows and improve daily productivity.
+          A fork of an AI coding assistant CLI, adapted to my workflow, that I use every day to write code. The agents split work between linked sessions, open merge requests in Gitea and watch deployments in Coolify. It runs as several self-hosted microservices with Docker and CI, with a bridge that shares usage between accounts with a quota per user.
       - layout: top-middle
         title: Homelab Infrastructure
         description: |
@@ -61,13 +62,13 @@ content:
     layout: list
     content:
       - layout: left
-        title: University of Alicante (UA)
-        caption: 2024 - Present
-        sub_title: Bachelor's Degree in Computer Engineering
+        title: UNED (National Distance Education University)
+        caption: 2026 - Present
+        sub_title: Bachelor's Degree in Artificial Intelligence (in progress)
       - layout: left
         title: IES San Vicente
         caption: 2022 - 2024
-        sub_title: Higher Vocational Training in Cross-Platform App Development (DAM)
+        sub_title: Higher Vocational Diploma in Cross-Platform Application Development
         description: |
           Focused on project structures, team collaboration, and learning new frameworks while maintaining high code efficiency.
 
@@ -76,8 +77,8 @@ content:
     content: |
       * **Languages:** Java, Python, SQL, C#, C++.
       * **Technologies:** Spring Boot, Spring Batch, Hibernate/JPA, Angular, RabbitMQ, Microservices.
-      * **Tools/DevOps:** Docker, Jenkins, Git, Maven, Proxmox VE, Swagger/OpenAPI.
-      * **Languages:** Spanish (Native), English (Technical proficiency / B1).
+      * **Tools/DevOps:** Docker, Jenkins, Git, Maven, OpenShift, Kibana, Dynatrace, Coolify, Gitea, Proxmox VE, Swagger/OpenAPI.
+      * **Spoken languages:** Spanish (Native), English (B1), Norwegian (Beginner).
 
 # Footer
 footer_show_references: true
