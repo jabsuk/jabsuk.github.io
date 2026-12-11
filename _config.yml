@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: Juan Ageitos Bonaldi
-title: Software Developer
+title: Backend Software Developer
 email: ageitosbonaldijuan@outlook.es
 website: www.github.com/jabsuk
 
@@ -21,9 +21,11 @@ linkedin_username: juanagbo
 # About Section
 about_profile_image: images/oldImage.jpg
 about_content: |
-  I like to automate any repetitive task by programming my own tools; if I see something that can be optimized, I find a way to do it. 
-  
-  I am autonomous, I learn what I need on my own to move a project forward, and I don't settle for generic solutions. I am currently looking for new technical challenges where I can keep learning and apply my practical mindset to backend development.
+  Backend developer with about two years of professional experience building and maintaining Java and Spring Boot microservices at NTT DATA.
+
+  I investigate production issues, review code and work directly with the client. Outside work, I build my own tools: I built an AI agent orchestration tool that I use every day to write code.
+
+  I am an EU citizen and I plan to move to Norway in 2027.
 
 content:
   - title: Experience
@@ -31,15 +33,22 @@ content:
     content:
       - layout: left
         title: NTT DATA
-        caption: 2024 - Present
-        sub_title: Software Developer
+        caption: Jun 2024 - Present
+        sub_title: Software Developer · Alicante, Spain
         description: |
-          * **Software Engineering:** Design and development of microservices and REST APIs using Java (Spring Boot) and Angular.
-          * **Production Support:** Investigation of production incidents (Kibana, Dynatrace, OpenShift), merge request reviews, task estimation and direct work with the client.
-          * **Productivity Optimization:** Developed custom CLI tools for parallel microservice orchestration and Git workflow standardization.
-          * **Data Processing:** Implementation of batch processes for mass data loading using Spring Batch and JPA.
-          * **Infrastructure & DevOps:** Managed deployments with Docker/Jenkins and handled asynchronous communication with RabbitMQ.
-          * **APIs & Quality:** Designed technical manuals and interactive documentation using OpenAPI and Swagger.
+          * **Backend development:** Java and Spring Boot microservices and REST APIs, with an Angular frontend.
+          * **Messaging and batch processing:** RabbitMQ for asynchronous communication between services and Spring Batch with JPA for bulk data loading.
+          * **Production support:** Investigation of production incidents with Kibana, Dynatrace and OpenShift, from finding the cause to the fix.
+          * **Code review and teamwork:** Merge request reviews, task estimation and direct work with the client.
+          * **Deployments:** Docker and Jenkins pipelines.
+          * **Developer tooling:** Custom CLI tools for parallel microservice orchestration and a standard Git workflow.
+          * **Documentation:** Technical manuals and interactive API documentation with OpenAPI and Swagger.
+      - layout: left
+        title: NTT DATA
+        caption: Mar 2024 - May 2024
+        sub_title: Software Developer Intern
+        description: |
+          Angular and Java (Hibernate) development.
 
   - title: Projects
     layout: list
@@ -47,16 +56,20 @@ content:
       - layout: top-middle
         title: AI Orchestration Tool
         description: |
-          A fork of an AI coding assistant CLI, adapted to my workflow, that I use every day to write code. The agents split work between linked sessions, open merge requests in Gitea and watch deployments in Coolify. It runs as several self-hosted microservices with Docker and CI, with a bridge that shares usage between accounts with a quota per user.
+          A fork of an AI coding assistant CLI, adapted to my workflow. I use it every day to write code.
+          * Agents split work between linked sessions, open merge requests in Gitea and watch deployments in Coolify.
+          * Runs as several self-hosted microservices with Docker and CI.
+          * A bridge shares usage between accounts, with a quota for each user.
+          * Hardest problem: running many agent sessions at the same time (concurrency errors and memory use), solved by fixing each concurrency case and closing idle sessions.
       - layout: top-middle
-        title: Homelab Infrastructure
+        title: Homelab
         description: |
-          Management of a personal server using Proxmox VE for network services, security, and home automation.
+          Two machines running Proxmox VE with self-hosted services, monitored with Prometheus and Grafana.
       - layout: top-middle
         title: ImageScaler (Java)
         link: github.com/jabsuk/ImageScaler
         quote: >
-          With this project I learnt more about JavaFx and Java Streams, focusing on code efficiency.
+          With this project I learnt more about JavaFX and Java Streams, focusing on code efficiency.
 
   - title: Education
     layout: list
@@ -69,16 +82,17 @@ content:
         title: IES San Vicente
         caption: 2022 - 2024
         sub_title: Higher Vocational Diploma in Cross-Platform Application Development
-        description: |
-          Focused on project structures, team collaboration, and learning new frameworks while maintaining high code efficiency.
 
   - title: Skills
     layout: text
     content: |
-      * **Languages:** Java, Python, SQL, C#, C++.
-      * **Technologies:** Spring Boot, Spring Batch, Hibernate/JPA, Angular, RabbitMQ, Microservices.
-      * **Tools/DevOps:** Docker, Jenkins, Git, Maven, OpenShift, Kibana, Dynatrace, Coolify, Gitea, Proxmox VE, Swagger/OpenAPI.
-      * **Spoken languages:** Spanish (Native), English (B1), Norwegian (Beginner).
+      * **Programming languages:** Java, Python, SQL, C# (basic), C++ (basic).
+      * **Backend:** Spring Boot, Spring Batch, Hibernate/JPA, REST APIs, RabbitMQ, microservices.
+      * **Frontend:** Angular.
+      * **DevOps and operations:** Docker, Jenkins, OpenShift, Coolify, Gitea, Git, Maven, Linux, Proxmox VE.
+      * **Monitoring:** Kibana, Dynatrace, Prometheus, Grafana.
+      * **AI tools:** daily use of AI coding agents (Claude Code) and my own orchestration tool.
+      * **Spoken languages:** Spanish (native), English (B1), Norwegian (beginner).
 
 # Footer
 footer_show_references: true
